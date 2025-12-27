@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+</head>
+<body>
+    <form>
+    <h1>Student Registration Form</h1>
+    <p>Roll no :
+        <input type="text" name="rollno" placeholder="enter roll no">
+    </p>
+    <p>Student name :
+        <input type="text" name="studentname" placeholder="enter student name" required>
+    </p>
+    <p>Father name :
+        <input type="text" name="fathername" placeholder="enter father name">
+    </p>
+    <p>Date of birth :
+        <input type="text" name="day" placeholder="Day" size="2" maxlength="2">
+        -<input type="text" name="month" placeholder="month" size="2" maxlength="2">
+        -<input type="text" name="year" placeholder="Year" size="4" maxlength="4">(DD-MM-YYYY)
+    </p>
+    <p>
+    <label for="mobno">Mobile no :</label>
+    <input type="tel" name="num" id="mobno" placeholder="enter mobile no">
+    </p>
+    <p>
+    <label for="mail">Email :</label>
+        <input type="email" name="email" id="mail" placeholder="enter your email">
+    </p>
+    <p>
+    <label for="pass">Password :</label>
+        <input type="password" name="password" id="pass" placeholder="enter password">
+    </p>
+    <p>Gender :
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male">
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female">
+    </p>
+    <p>Department :
+        <input type="checkbox" name="department" value="cse" >CSE
+        <input type="checkbox" name="department" value="it" checked>IT
+        <input type="checkbox" name="department" value="ece">ECE
+        <input type="checkbox" name="department" value="civil">Civil
+        <input type="checkbox" name="department" value="mech">Mech
+    </p>
+    <p>Course :<select name="course">
+            <option value="select course">-----------select your course's------------</option>
+            <option value="ecommerce">E commerce</option>
+            <option value="web development"selected>Web development</option>
+            <option value="graphic designing">graphic designing</option>
+            <option value="ui/ux">ui/ux</option>
+    </select>   
+    </p>
+    <p>Student photo :
+        <input type="file" name="file" id=""required>
+    </p>
+    <p>city :
+        <input type="text" name="city" placeholder="enter city">
+    </p>
+    <p>
+        <label for="address">Address :</label>
+        <textarea name="address" id="address" placeholder="enter your address"></textarea>
+        </p>
+    <button>Register</button>
+    </form>
+    
+    
+</body>
+</html>
+
